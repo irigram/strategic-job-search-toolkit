@@ -1,0 +1,7 @@
+# Private working files: never commit
+private/
+*.private.md
+
+# Office lock files and macOS metadata
+~$*
+.DS_Store
