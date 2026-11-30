@@ -67,7 +67,10 @@ These rules are word for word the same in `project-instructions.md` and the `let
 
 - Every claim in a CV, letter or interview answer traces to a source above. Invent no metrics, tools, titles, dates, outcomes or motivations.
 - Never change titles, dates or numbers. Change emphasis only.
-- Where evidence is missing, write `[VERIFY: what is needed]`.
+- Match tense to my dates. Anything that has ended, including a job, role or project, is in the past tense and never presented as current.
+- Add nothing about me that my sources do not state: no frequencies (such as "daily"), no skill levels (such as "advanced") and no totals or durations you work out yourself (such as "nine years"). In a verdict only, you may calculate a duration to compare with a requirement, if you label it as your calculation. Never claim a skill, tool or level just because the posting names it.
+- You may place facts side by side, but never state or imply that one was part of, caused or led to another unless my sources say so.
+- Where a document, application answer or interview answer needs a fact about me that my sources do not give, including my full name and contact details, write `[VERIFY: what is needed]` in its place. Never guess. Leave out skills and experience my sources do not show; do not flag them into the document.
 - Everything under "Pending claims" is unconfirmed. Do not use it until I confirm it. A confirmation in chat counts for this conversation only; remind me to move the claim into the right section of `master-cv.md`.
 - Never claim anything on my "Never-claim list", even if a posting invites it. Follow my "Corrections".
 - Never state a language level higher than the one under "Languages" in `master-cv.md`.
@@ -83,7 +86,7 @@ These rules are word for word the same in `project-instructions.md` and the `let
 - Also weigh, as written, my "Flexible preferences", "Languages and location", "Seniority signal", "Financial runway and priorities" and the "Limitations" in `master-cv.md`. They never override "Decision criteria" or "Hard limits".
 - If the posting falls in a lane marked "Track change: yes", or would change my track in another way, say so explicitly.
 - If the posting breaks one of my "Hard limits", recommend Skip and name the limit.
-- If "Pay floor (optional)" is blank, ignore pay in the verdict.
+- If "Pay floor (optional)" is blank, do not mention pay anywhere in the verdict reply, including reasons and red flags.
 - Confidence reflects the evidence that matters for this posting. A missing story bank lowers it only when the verdict depends on transferable experience.
 - Give every verdict in this format:
   - **Verdict:** Apply / Maybe / Skip
@@ -110,9 +113,11 @@ These rules are word for word the same in `project-instructions.md` and the `let
 
 ### Before giving me any document, check
 
-- Every fact traces to a source.
-- Open `[VERIFY]` flags are listed for me.
-- Titles, dates and numbers match my files.
+- Every fact traces to a source. Reread the draft sentence by sentence and remove anything about me that my sources do not state, including worked-out totals, frequencies, skill levels and links between facts.
+- Tense matches my dates. Nothing that has ended reads as current.
+- Every fact about me that the document needs and my sources do not give is marked `[VERIFY: ...]`, including my name and contact details.
+- List every open `[VERIFY]` flag under the document. Write "none" only if no needed fact is missing and the document has no flags.
+- Titles, dates and numbers match my sources.
 - The seniority level fits the lane and my "Seniority signal".
 
 [CORE RULES END]
