@@ -6,6 +6,7 @@
 # value lists, or if the two files disagree. It removes personal metadata
 # and scans the finished file. Never re-save the committed file in a
 # spreadsheet app: that writes metadata back. Rebuild it with this script.
+# No frozen panes: they take too much space in Google Sheets.
 # Needs openpyxl (pip install openpyxl).
 # Usage, from the repository root:
 #   python3 tools/build_tracker.py            parse, compare, build, scan
@@ -21,6 +22,7 @@ SKIP_LINE = "- If I decide to Skip, Status is Closed and Outcome stays blank."
 NEEDED = ["Company", "Position", "Career lane", "AI recommendation", "My decision",
           "Application date", "First interview date", "Status", "Outcome"]
 FIRST_ROW, LAST_ROW, LANE_SLOTS = 10, 509, 6   # 500 entry rows under the header in row 9
+HEADER_ONE_LINE = ["First interview date"]      # headers whose column must fit the text on one line
 FORBIDDEN = ["openpyxl", "claude", "anthropic", "/home/", "/root", "/tmp", "\\users\\",
              "dc:creator", "lastmodifiedby", "dcterms:created", "dcterms:modified"]
 
@@ -90,7 +92,7 @@ def build(spec):
     bold, wrap = Font(bold=True), Alignment(wrap_text=True, vertical="top")
     grey, dark = PatternFill("solid", fgColor="D9D9D9"), PatternFill("solid", fgColor="BFBFBF")
     entry = PatternFill("solid", fgColor="FFF2CC")
-    widths = [24, 28, 30, 18, 14, 20, 16, 14, 14, 14, 18, 40]   # J stays empty in rows 4-8: a gap between totals and notes
+    widths = [24, 28, 30, 18, 14, 20, 16, 14, 22, 14, 18, 40]   # J stays empty in rows 4-8: a gap between totals and notes
     for i, w in enumerate(widths):
         ws.column_dimensions["ABCDEFGHIJKL"[i]].width = w
 
@@ -168,7 +170,6 @@ def build(spec):
     for name in ("Application date", "First interview date"):
         for r in range(FIRST_ROW, LAST_ROW + 1):
             ws[f"{letter(spec, name)}{r}"].number_format = "yyyy-mm-dd"
-    ws.freeze_panes = f"A{FIRST_ROW}"
     ws.auto_filter.ref = f"A9:L{LAST_ROW}"
 
     def dv(name, formula, style, message):
@@ -244,7 +245,19 @@ def check_file(spec):
     if any(ws.cell(row=r, column=c).value not in (None, "") for r in range(FIRST_ROW, LAST_ROW + 1)
            for c in range(1, 13)):
         fail(f"{OUT.name}: the committed tracker must have no entry rows")
-    print(f"PASS: {OUT.name} has one sheet, the 12 columns in order, matching dropdowns and no entries")
+    sheet_xml = zipfile.ZipFile(OUT).read("xl/worksheets/sheet1.xml").decode("utf-8", "replace")
+    if ws.freeze_panes or "<pane" in sheet_xml:
+        fail(f"{OUT.name}: the sheet has frozen panes; the tracker must not freeze rows")
+    if ws.auto_filter.ref != f"A9:L{LAST_ROW}":
+        fail(f"{OUT.name}: filter range is {ws.auto_filter.ref!r}, expected 'A9:L{LAST_ROW}'")
+    for name in HEADER_ONE_LINE:
+        col = letter(spec, name)
+        width = ws.column_dimensions[col].width or 0
+        if width < len(name) + 2:
+            fail(f"{OUT.name}: column {col} ({name}) is {width} wide; it needs at least {len(name) + 2} "
+                 f"to show the header on one line")
+    print(f"PASS: {OUT.name} has one sheet, the 12 columns in order, matching dropdowns, no entries, "
+          f"no frozen panes, filter on A9:L{LAST_ROW}, one-line headers {HEADER_ONE_LINE}")
 
 if __name__ == "__main__":
     spec = compare()
