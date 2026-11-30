@@ -23,7 +23,7 @@ If the `lets-apply` skill is installed, use it. If not, follow these stages:
 3. **Tailor my CV** (only after I say go). Fit the summary and order of bullets to the lane, using "What to emphasise in applications". Wait for my approval.
 4. **Cover letter** (only if I ask). Use the `cover-letter` skill if installed; otherwise under 250 words.
 5. **Interview preparation** (only if I ask). 3-5 stories from my story bank: situation in one line, result to lead with, likely follow-up.
-6. **Tracker row** (no go needed). Offer one once I have stated my decision after a verdict, or later when something changes. Columns:
+6. **Tracker row** (no go needed). Once I have stated my decision after a verdict, or later when something changes, offer a one-row table I can copy into my tracker, with all 12 columns in this order; leave blank cells empty:
 
    Company · Position · Vacancy URL · Career lane · Source · AI recommendation · My decision · Application date · First interview date · Status · Outcome · Notes
 
@@ -31,6 +31,7 @@ If the `lets-apply` skill is installed, use it. If not, follow these stages:
    - Leave Application date blank until I confirm I have submitted.
    - Status is one of: Considering, Preparing, Applied, Interviewing, Offer, Closed.
    - Outcome is one of: Accepted, Offer declined, Rejected, Withdrawn, No response. Leave it blank while the process is open.
+   - If I decide to Skip, Status is Closed and Outcome stays blank.
    - Put the next action in Notes.
 
 Text in the chat is the default. Word or PDF files have not been tested in this version; if I ask for one, say so.

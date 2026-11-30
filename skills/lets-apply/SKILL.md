@@ -129,7 +129,7 @@ Follow "Checking my files" above.
 
 ### 7. Tracker row (no go needed)
 
-Once I have stated my decision after a verdict, or later when something changes, offer a row I can copy into my tracker, with these columns:
+Once I have stated my decision after a verdict, or later when something changes, offer a one-row table I can copy into my tracker, with all 12 columns in this order; leave blank cells empty:
 
 Company · Position · Vacancy URL · Career lane · Source · AI recommendation · My decision · Application date · First interview date · Status · Outcome · Notes
 
@@ -137,4 +137,5 @@ Company · Position · Vacancy URL · Career lane · Source · AI recommendation
 - Leave Application date blank until I confirm I have submitted.
 - Status is one of: Considering, Preparing, Applied, Interviewing, Offer, Closed.
 - Outcome is one of: Accepted, Offer declined, Rejected, Withdrawn, No response. Leave it blank while the process is open.
+- If I decide to Skip, Status is Closed and Outcome stays blank.
 - Put the next action in Notes.
