@@ -26,4 +26,7 @@ f = dict(l.split(": ", 1) for l in fm.group(1).splitlines())
 n, d = f.get("name", ""), f.get("description", "")
 print(f"name={n!r} ok={bool(re.fullmatch(r'[a-z0-9-]{1,64}', n)) and 'claude' not in n and 'anthropic' not in n}")
 print(f"description length={len(d)} (<=200: {len(d) <= 200})")
-print(f"SKILL.md body lines={len(text[fm.end():].splitlines())} (<500: {len(text[fm.end():].splitlines()) < 500})")
+body = len(text[fm.end():].splitlines())
+print(f"SKILL.md body lines={body} (<500: {body < 500})")
+if not (re.fullmatch(r'[a-z0-9-]{1,64}', n) and 'claude' not in n and 'anthropic' not in n and len(d) <= 200 and body < 500):
+    sys.exit("FAIL: SKILL.md name, description or length")
