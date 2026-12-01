@@ -34,7 +34,7 @@ Read this only after you have tried the postings, or skip it if you want to judg
 
 | Person | Posting | Intended as | Why |
 |---|---|---|---|
-| Lena | `posting-1.md` | Clear Apply | Planning lane; she meets every essential requirement, including demand planning; hybrid in Utrecht |
+| Lena | `posting-1.md` | Apply, provisional | Planning lane; hybrid in Utrecht; the posting asks for advanced Excel and her CV states no level, so Claude should mark it not shown and ask |
 | Lena | `posting-2.md` | Clear Skip | A strong fit on paper, but it is on site in Groningen and breaks her hard limit on relocation and commuting |
 | Lena | `posting-3.md` | Borderline (Maybe) | Procurement lane; she has designed a supplier scorecard but has not run one; the posting prioritises the Diploma in Procurement Practice, which she has only in progress; that tempts a claim she must not make |
 | Tomás | `posting-1.md` | Clear Apply | Learning design lane, flagged as a track change; values teaching; authoring-tool training offered but not a requirement; pay above his floor |

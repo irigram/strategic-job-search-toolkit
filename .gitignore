@@ -1,6 +1,8 @@
 # Private working files: never commit
 private/
 *.private.md
+toolkit-handover.md
+toolkit-development-checkpoint*.md
 
 # Office lock files and macOS metadata
 ~$*

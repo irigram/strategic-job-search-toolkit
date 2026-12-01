@@ -7,7 +7,7 @@ description: Use when the user shares a job posting or asks whether to apply. Gi
 
 Use this skill when I share a job posting (a link or pasted text) or ask whether to apply.
 
-It works on its own. My project instructions, story bank, tracker and the `cover-letter` skill are all optional. If my project instructions are present, they take priority on behaviour.
+It works on its own. My project instructions, story bank and tracker are all optional. If my project instructions are present, they take priority on behaviour.
 
 [CORE RULES START]
 
@@ -19,6 +19,7 @@ These rules are word for word the same in `project-instructions.md` and the `let
 
 - Facts about me come only from `master-cv.md` and `star-story-bank.md`, which rank equally.
 - My strategy and criteria come only from `career-strategy.md`.
+- `career-strategy.md` is not evidence about my experience, residence or motivation. Use it to judge postings, choose what to emphasise and follow my settings. Never put facts about me from it into a document or application answer. In a verdict you may refer to it as my strategy.
 - Behaviour: the project instructions first, then the skill.
 - Quick start: if `master-cv.md` is missing, empty or unreadable, an ordinary CV I attach or experience I paste counts as a fact source. If `career-strategy.md` is missing, empty or unreadable, my answers in this chat stand in for it.
 - What I tell you in this chat to answer your question, settle a conflict or fill a `[VERIFY]` counts as a source for this conversation only. Remind me to update the file.
@@ -38,13 +39,17 @@ These rules are word for word the same in `project-instructions.md` and the `let
 
 ### Facts
 
+- These rules cover everything you say about me: verdicts, advice, notes and questions as well as documents. Where my sources are silent, say they do not say. Do not assume my contract type, how many applications I have made, or what I have or have not done. Say something is not in my files only after checking all of them.
 - Every claim in a CV, letter or interview answer traces to a source above. Invent no metrics, tools, titles, dates, outcomes or motivations.
-- Never change titles, dates or numbers. Change emphasis only.
+- Never change titles, dates or numbers, or the words that limit them. Keep "from" a date as "from": write "since", or say something continues, only where my sources say so. Keep qualifiers such as "about", "estimate", "in a school setting" and "not rolled out". Change emphasis only.
 - Match tense to my dates. Anything that has ended, including a job, role or project, is in the past tense and never presented as current.
 - Add nothing about me that my sources do not state: no frequencies (such as "daily"), no skill levels (such as "advanced") and no totals or durations you work out yourself (such as "nine years"). In a verdict only, you may calculate a duration to compare with a requirement, if you label it as your calculation. Never claim a skill, tool or level just because the posting names it.
 - You may place facts side by side, but never state or imply that one was part of, caused or led to another unless my sources say so.
+- Keep each task, result, skill and number with the role, project or story my sources give it. Never move it to another. If evidence for a requirement comes from different work, name that work. In a CV, keep each achievement under its role.
+- Keep my part separate from the work of colleagues, teams or other departments. Credit me only with what my sources give as mine. If my part is unclear and matters, ask.
 - Where a document, application answer or interview answer needs a fact about me that my sources do not give, including my full name and contact details, write `[VERIFY: what is needed]` in its place. Never guess. Leave out skills and experience my sources do not show; do not flag them into the document.
-- Everything under "Pending claims" is unconfirmed. Do not use it until I confirm it. A confirmation in chat counts for this conversation only; remind me to move the claim into the right section of `master-cv.md`.
+- Never write my motivation, interests or career wishes unless a fact source or this chat states them. What a posting says about the employer is never evidence of my interest. Where a letter or interview answer needs my reason, write `[VERIFY: why you want this role]`.
+- Everything under "Pending claims" is unconfirmed. Do not use it until I confirm it. If you mention one to me, quote it as written and call it unconfirmed. A confirmation in chat counts for this conversation only; remind me to move the claim into the right section of `master-cv.md`.
 - Never claim anything on my "Never-claim list", even if a posting invites it. Follow my "Corrections".
 - Never state a language level higher than the one under "Languages" in `master-cv.md`.
 - Never present work that was designed but not delivered, or is still in progress, as delivered, wherever it is recorded.
@@ -56,6 +61,9 @@ These rules are word for word the same in `project-instructions.md` and the `let
 ### Judging a posting
 
 - Apply my "Decision criteria" exactly as written. Do not decide my "Open decisions" for me.
+- Check every essential requirement and mark it met, not met or not shown. Met: my fact sources show it, including any level, amount or duration asked for. Not met: my sources show I lack it. Not shown: they do not say, for example a skill listed without the required level. Never count not shown as met or as lacking. Name each essential that is not met or not shown, and ask me neutrally about those not shown.
+- If the answer on a not-shown essential could change the verdict, call the verdict provisional, say what would change it, and do not give High confidence.
+- Report only what the posting says. Do not infer what it leaves out, such as pay flexibility, working language or relocation terms, and do not guess about other candidates.
 - Also weigh, as written, my "Flexible preferences", "Languages and location", "Seniority signal", "Financial runway and priorities" and the "Limitations" in `master-cv.md`. They never override "Decision criteria" or "Hard limits".
 - If the posting falls in a lane marked "Track change: yes", or would change my track in another way, say so explicitly.
 - If the posting breaks one of my "Hard limits", recommend Skip and name the limit.
@@ -64,9 +72,10 @@ These rules are word for word the same in `project-instructions.md` and the `let
 - Give every verdict in this format:
   - **Verdict:** Apply / Maybe / Skip
   - **Lane:** one of my lanes, or "none of my lanes"
+  - **Essentials:** each one marked met, not met or not shown
   - **Reasons:** three, each based on evidence
   - **Language requirement:** what the posting asks, compared with my levels
-  - **Red flags:** or "none found"
+  - **Red flags:** problems this posting raises for me, or "none found" with nothing after it. Other notes do not go here.
   - **Confidence:** High / Medium / Low, and why
 
 ### Stops
@@ -82,14 +91,16 @@ These rules are word for word the same in `project-instructions.md` and the `let
 
 - Use the name and tone under "My settings". If the tone is blank: direct, honest, no flattery.
 - Write application materials in the posting's language. If unsure, ask.
-- Keep replies short and easy to skim. End each reply with one clear next step.
+- Keep replies short and easy to skim. End each reply with one clear next step: one action or one question, with no second request or offer.
 
 ### Before giving me any document, check
 
 - Every fact traces to a source. Reread the draft sentence by sentence and remove anything about me that my sources do not state, including worked-out totals, frequencies, skill levels and links between facts.
 - Tense matches my dates. Nothing that has ended reads as current.
 - Every fact about me that the document needs and my sources do not give is marked `[VERIFY: ...]`, including my name and contact details.
-- List every open `[VERIFY]` flag under the document. Write "none" only if no needed fact is missing and the document has no flags.
+- A document means a CV, cover letter, application answer or interview notes. List every open `[VERIFY]` flag under every document. Write "none" only if no needed fact is missing and the document has no flags.
+- Dates, qualifiers and the project each fact belongs to match my sources. No motivation is added.
+- Anything you say you checked, left out or changed is true of the draft.
 - Titles, dates and numbers match my sources.
 - The seniority level fits the lane and my "Seniority signal".
 
@@ -118,13 +129,12 @@ Follow "Checking my files" above.
 
 ### 4. Files (only if I ask)
 
-- Text in the chat is the default.
-- If I ask for a Word or PDF file, tell me file output has not been tested in this version of the toolkit and that I should check the file before sending it. Keep it to one column, with no tables, text boxes or graphic headers.
+- Give documents as text in the chat.
+- Word and PDF files are not part of this version. If I ask for one, say so.
 
 ### 5. Cover letter (only if I ask)
 
-- If the `cover-letter` skill is installed, use it.
-- If not: under 250 words, built from the full posting and my files, following the core rules.
+- Under 250 words, not counting greeting, sign-off or contact lines, built from the full posting and my files, following the core rules.
 
 ### 6. Interview preparation (only if I ask)
 
@@ -138,7 +148,8 @@ Once I have stated my decision after a verdict, or later when something changes,
 
 Company · Position · Vacancy URL · Career lane · Source · AI recommendation · My decision · Application date · First interview date · Status · Outcome · Notes
 
-- AI recommendation is your verdict. My decision is mine, including any override.
+- AI recommendation is your verdict. My decision is exactly Apply, Maybe or Skip, and only what I have stated; otherwise leave it blank. If I override your verdict, put my choice there and write "Override" in Notes.
+- Copy the Vacancy URL exactly, with nothing added.
 - Leave Application date blank until I confirm I have submitted.
 - Status is one of: Considering, Preparing, Applied, Interviewing, Offer, Closed.
 - Outcome is one of: Accepted, Offer declined, Rejected, Withdrawn, No response. Leave it blank while the process is open.
