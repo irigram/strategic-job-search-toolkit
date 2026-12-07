@@ -37,8 +37,8 @@ This first verdict is provisional and has low confidence, because your strategy 
 2. Start a new chat in your Project. Attach the three templates from `context` and your CV.
 3. Copy the whole prompt in the box and send it.
 4. This guided interview is a beta: check each draft, correct it, and approve it only when it is true.
-5. Save each finished file under its original name: `master-cv.md`, `career-strategy.md` and, if you made one, `star-story-bank.md` (optional, but highly recommended).
-6. Add the finished files to the Project, replacing older copies.
+5. Claude gives each approved file as text and as a downloadable file. Keep each one under its original name: `master-cv.md`, `career-strategy.md` and, if you made one, `star-story-bank.md` (optional, but highly recommended).
+6. Claude does not change the files in your Project. To update the Project, delete the old copy of each file from the Project's files, then add the new one. Do not keep both: a Project does not replace a file with the same name.
 
 ## 7. Check a posting
 
@@ -59,4 +59,4 @@ You can keep your personal tracker in Google Sheets or Excel.
 
 ## Keep your files current
 
-Claude is instructed not to rely on memory of past chats. When something changes, update your file and replace it in the Project.
+Claude is instructed not to rely on memory of past chats. When something changes, update your file, delete the old copy from the Project's files and add the new one.
