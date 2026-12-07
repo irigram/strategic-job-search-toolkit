@@ -82,6 +82,40 @@ def compare():
 def letter(spec, name):
     return "ABCDEFGHIJKL"[spec["columns"].index(name)]
 
+def style(ws):
+    # Looks only: no values read by formulas, no validation, no row or column positions.
+    from copy import copy
+    from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+    green, grey = PatternFill("solid", fgColor="D9EAD3"), PatternFill("solid", fgColor="D9D9D9")
+    thin = Side(style="thin", color="999999")
+    for r in range(4, 9):
+        for c in "ABCDEFGHI":
+            cell = ws[f"{c}{r}"]
+            cell.border = Border(left=thin, right=thin, top=thin, bottom=thin)
+            cell.alignment = Alignment(horizontal="left" if c == "A" else "center", vertical="center",
+                                       wrap_text=True)
+            if r >= 5 and c != "A":   # calculated cells
+                cell.fill = green
+    ws["H4"].fill, ws["I4"].fill = grey, green
+    for c in "ABCDEFGHIJKL":
+        ws[f"{c}9"].alignment = Alignment(vertical="center", wrap_text=True)
+
+    ws["G3"] = "Green cells calculate automatically: do not type or paste in them."
+    ws.merge_cells("G3:I3")
+    ws["G3"].font = Font(bold=True)
+    ws["G3"].alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+    edge = Side(style="medium", color="E06666")
+    for c in "GHI":
+        ws[f"{c}3"].fill = PatternFill("solid", fgColor="F4B6B0")
+        ws[f"{c}3"].border = Border(top=edge, bottom=edge, left=edge if c == "G" else None,
+                                    right=edge if c == "I" else None)
+
+    for row in ws.iter_rows(min_row=1, max_row=LAST_ROW, max_col=12):
+        for cell in row:
+            font = copy(cell.font)
+            font.name, font.scheme, font.size = "Arial", None, 18 if cell.coordinate == "A1" else 10
+            cell.font = font
+
 def build(spec):
     from openpyxl import Workbook
     from openpyxl.styles import Font, PatternFill, Alignment
@@ -92,30 +126,29 @@ def build(spec):
     bold, wrap = Font(bold=True), Alignment(wrap_text=True, vertical="top")
     grey, dark = PatternFill("solid", fgColor="D9D9D9"), PatternFill("solid", fgColor="BFBFBF")
     entry = PatternFill("solid", fgColor="FFF2CC")
-    widths = [24, 28, 30, 18, 14, 20, 16, 14, 22, 14, 18, 40]   # J stays empty in rows 4-8: a gap between totals and notes
+    widths = [28, 28, 30, 18, 14, 21, 16, 19, 22, 14, 18, 40]
     for i, w in enumerate(widths):
         ws.column_dimensions["ABCDEFGHIJKL"[i]].width = w
 
     ws["A1"] = "Job search tracker"
     ws["A1"].font = Font(bold=True, size=14)
-    ws["A2"] = ("Make a private copy for your real data and never publish or share it. Only Company and Position "
-                "are needed; leave the rest blank until it applies. Application date: only after you have "
-                "submitted. If you decide to Skip, set Status to Closed and leave Outcome blank.")
-    ws["A3"] = (f"The summary counts the {LAST_ROW - FIRST_ROW + 1} entry rows {FIRST_ROW} to {LAST_ROW}; rows "
-                f"below {LAST_ROW} are not counted. The dropdowns help but do not protect your data: pasting can "
-                "bypass or remove them. A lane not typed exactly as in row 4 counts under Other or no lane; offers "
-                "count only the exact values Offer, Accepted and Offer declined; any entry in a date column "
+    ws["A2"] = ("Use a private copy for real data; never publish or share it. Only Company and Position are "
+                "required. Add an Application date only after you submit. If you Skip, set Status to Closed and "
+                "leave Outcome blank.")
+    ws["A3"] = (f"The summary counts rows {FIRST_ROW} to {LAST_ROW} only. Pasting can bypass or remove dropdowns. "
+                "A lane that does not match row 4 counts under Other or no lane. Any entry in a date column "
                 "counts as a date.")
     for r in (2, 3):
-        ws.merge_cells(f"A{r}:L{r}")
+        ws.merge_cells(f"A{r}:F{r}")
         ws[f"A{r}"].alignment = wrap
-        ws.row_dimensions[r].height = 32 if r == 2 else 45
+        ws.row_dimensions[r].height = 30
 
     lanes_first, lanes_last = "B", "ABCDEFGHIJKL"[LANE_SLOTS]   # B..G
     other, total = "ABCDEFGHIJKL"[LANE_SLOTS + 1], "ABCDEFGHIJKL"[LANE_SLOTS + 2]  # H, I
-    ws["A4"] = "Your lanes (type them, as in career-strategy.md)"
+    ws["A4"] = ("Type your lane names (from career-strategy.md) in the yellow cells. If you have only one lane, "
+                "leave the other yellow cells empty.")
     ws["A4"].font, ws["A4"].alignment = bold, wrap
-    ws.row_dimensions[4].height = 32
+    ws.row_dimensions[4].height = 72
     for i in range(LANE_SLOTS):
         ws.cell(row=4, column=2 + i).fill = entry
     ws[f"{other}4"], ws[f"{total}4"] = "Other or no lane", "Total"
@@ -148,17 +181,20 @@ def build(spec):
     ws[f"{total}8"] = f"=IF({total}5=0,\"\",SUMPRODUCT({both})/{total}5)"
     for c in "BCDEFGHI":
         ws[f"{c}8"].number_format = "0%"
-    ws["K5"] = ("Applications: rows with an application date. Interviews: rows with a first interview date, "
+    ws["J4"] = "Calculation notes"
+    ws["J4"].font, ws["J4"].alignment = bold, Alignment(vertical="bottom", indent=1)
+    ws["J5"] = ("Applications: rows with an application date. Interviews: rows with a first interview date, "
                 "whatever the status. Offers: Status Offer, or Outcome Accepted or Offer declined.")
-    ws["K8"] = ("Interview rate: rows with both an application date and a first interview date, divided by "
+    ws["J8"] = ("Interview rate: rows with both an application date and a first interview date, divided by "
                 "applications. Small numbers are unreliable.")
     note = Font(italic=True, color="595959")
     for r in (5, 8):
-        ws.merge_cells(f"K{r}:L{r + (2 if r == 5 else 0)}")
-        ws[f"K{r}"].alignment, ws[f"K{r}"].font = wrap, note
+        ws[f"J{r}"].alignment, ws[f"J{r}"].font = Alignment(wrap_text=True, vertical="top", indent=1), note
+    for area in ("J4:L4", "J5:L7", "J8:L8"):
+        ws.merge_cells(area)
     for r in (5, 6, 7):
         ws.row_dimensions[r].height = 20
-    ws.row_dimensions[8].height = 45
+    ws.row_dimensions[8].height = 32
     for r in range(4, 9):
         ws[f"{total}{r}"].font = bold
 
@@ -182,6 +218,8 @@ def build(spec):
     for name, vals in (("AI recommendation", spec["verdicts"]), ("My decision", spec["verdicts"]),
                        ("Status", spec["status"]), ("Outcome", spec["outcome"])):
         dv(name, '"' + ",".join(vals) + '"', "stop", "Choose a value from the list.")
+    style(ws)
+    wb._fonts[0] = Font(name="Arial", size=10)   # default font for cells with no style of their own
     wb.calculation.fullCalcOnLoad = True
 
     raw = io.BytesIO()
