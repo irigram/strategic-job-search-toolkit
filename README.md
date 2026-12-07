@@ -20,12 +20,7 @@ In 2026, when I found myself looking for a job again, I built my own AI-assisted
 
 Here are the results of my two job searches, each lasting around three months:
 
-| | 2024 | 2026 |
-|---|---|---|
-| Applications | 222 | 29 |
-| Interviews | 18 | 6 |
-| Offers | 2 | 1 (accepted) |
-| Interviews per application | 8.1% | 20.7% |
+![Results of two job searches. 2024, chasing volume: 222 applications, 18 interviews, 8.1% interviews per application, 2 offers. 2026, strategic workflow: 29 applications, 6 interviews, 20.7% interviews per application, 1 offer (accepted).](assets/results-2024-vs-2026.png)
 
 With my workflow, I sent 87% fewer applications and got 2.6x higher interview conversion.
 
