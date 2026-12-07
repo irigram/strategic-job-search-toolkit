@@ -6,7 +6,11 @@ by [IRIGRAM](https://irigram.com)
 
 A free toolkit that helps you decide which jobs are worth applying for, using the ordinary Claude app. It starts with your experience and your strategy, gives you an Apply, Maybe or Skip recommendation for each posting, and leaves the decision to you. No terminal or code is needed. It is intentionally simple in its technical setup but rich in meaningful professional context.
 
-> **First version.** This toolkit is shared as an early, working version, not a finished product. It has been lightly tested (see [Status and limitations](#status-and-limitations)). Check everything it writes before you rely on it or send it.
+> **First community release.** This toolkit is an adaptation of the personalised job search workflow developed and used during the author's own job search in 2026. Following interest from the Reddit community, it is shared free for others to explore, adapt and use.
+>
+> It is an early, working version, not a finished product. It has been tested with fictional candidate profiles, and not every scenario has been covered (see [Status and limitations](#status-and-limitations)). Check everything it writes before you rely on it.
+>
+> Feedback and suggestions are welcome through GitHub Issues.
 
 ## What it does
 
@@ -20,11 +24,11 @@ A free toolkit that helps you decide which jobs are worth applying for, using th
 - It does not apply for jobs or send anything.
 - It does not promise interviews or offers.
 - It does not create Word or PDF files in this version.
-- It does not save or edit your files.
+- It does not save or edit the files in your Project.
 
 ## What you need
 
-- A Claude account. [VERIFY before release: free-account setup from start to finish, and its limits]
+- A Claude account. The toolkit was set up and tested on the Free plan; usage limits depend on your plan.
 - Code execution turned on, which skills require.
 - One Claude Project for your job search.
 - A spreadsheet app (Google Sheets or Excel) for the tracker, if you want one

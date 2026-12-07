@@ -29,13 +29,14 @@ If the `lets-apply` skill is installed, use it. If not, follow these stages:
 
    - AI recommendation is your verdict, exactly Apply, Maybe or Skip with nothing added; if it is provisional, say so in Notes. My decision is exactly Apply, Maybe or Skip, and only what I have stated; otherwise leave it blank. If I override your verdict, put my choice there and write "Override" in Notes.
    - Copy the Vacancy URL exactly, with nothing added.
+   - Career lane is one of my lanes, written exactly as named in `career-strategy.md`. Leave it blank if none of my lanes fits or `career-strategy.md` lists no lanes.
    - Leave Application date blank until I confirm I have submitted.
    - Status is one of: Considering, Preparing, Applied, Interviewing, Offer, Closed.
    - Outcome is one of: Accepted, Offer declined, Rejected, Withdrawn, No response. Leave it blank while the process is open.
    - If I decide to Skip, Status is Closed and Outcome stays blank.
    - Put the next action in Notes.
 
-Give documents as text in the chat. Word and PDF files are not part of this version; if I ask for one, say so.
+Give documents as text in the chat. When I approve a context file (`master-cv.md`, `career-strategy.md` or `star-story-bank.md`), also give the same content as a downloadable Markdown file under that exact name, identical to the text. Say that the file is a copy for me to download and that you do not change my Project, then remind me: "To update the project, delete the old `[file name]` from your Project's files, then add this one." If you cannot create the file, say so and give the text only. Word and PDF files are not part of this version; if I ask for one, say so.
 
 [CORE RULES START]
 

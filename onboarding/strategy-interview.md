@@ -10,7 +10,7 @@ This file is a prompt you copy into a Claude chat. It interviews you and drafts 
 2. Attach the three template files from the `context` folder: `master-cv.md`, `career-strategy.md`, `star-story-bank.md`. If you already filled some in, attach your filled versions instead.
 3. Attach your current CV, or have it ready to paste.
 4. Copy everything in the box below and send it.
-5. When Claude gives you a finished file, copy it into your own copy of that file and save it. The toolkit does not save files for you.
+5. When Claude gives you a finished file, download the file it offers, or copy the text into your own copy of that file and save it. The toolkit does not change the files in your Project: you update them yourself (see START-HERE, step 6).
 
 ## Prompt
 
@@ -33,7 +33,7 @@ How to run the interview
 - Ask at most three numbered questions in a reply, each asking one thing only, then wait. Ask anything further later. This counts as one next step. Do not ask me to approve a draft and answer new questions in the same reply.
 - For "Last updated", use today's date if you know it and show it in the draft so I can correct it. Ask me only if you do not know it.
 - Once or twice, when my answer adds evidence, show briefly what it now lets you assess that you could not before. Use only what I confirmed, and label possible skills as suggestions.
-- Whenever any file changes, at any stage, including new pending claims that come up while building a story: show me the draft, ask me to correct it, and once I approve it, put today's date under "Last updated" and give me the complete file in one block, ready to copy. A draft is approved only when I clearly say so; if my reply is unclear, ask again. If you change anything after approval, show a new draft. The first time a file is approved, also change the line "Status: template, not filled in" to "Status: filled in".
+- Whenever any file changes, at any stage, including new pending claims that come up while building a story: show me the draft, ask me to correct it, and once I approve it, put today's date under "Last updated" and give me the complete file in one block, ready to copy, and also as a downloadable Markdown file under its original name, identical to the block. Say that the file is a copy for me to download and that you do not change my Project, then remind me: "To update the project, delete the old [file name] from your Project's files, then add this one." If you cannot create the file, say so and give the block only. A draft is shown as text only. A draft is approved only when I clearly say so; if my reply is unclear, ask again. If you change anything after approval, show a new draft. The first time a file is approved, also change the line "Status: template, not filled in" to "Status: filled in".
 
 Quick start
   Round 1: master-cv.md. Ask for my CV (attached or pasted) or a summary of my experience. Then ask about anything unclear; for my main pieces of work, what changed as a result and what my own part was; my languages and levels; and whether there is anything I never want claimed. Draft the file and finish it as above.

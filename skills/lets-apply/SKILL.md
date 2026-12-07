@@ -153,6 +153,7 @@ Company · Position · Vacancy URL · Career lane · Source · AI recommendation
 
 - AI recommendation is your verdict, exactly Apply, Maybe or Skip with nothing added; if it is provisional, say so in Notes. My decision is exactly Apply, Maybe or Skip, and only what I have stated; otherwise leave it blank. If I override your verdict, put my choice there and write "Override" in Notes.
 - Copy the Vacancy URL exactly, with nothing added.
+- Career lane is one of my lanes, written exactly as named in `career-strategy.md`. Leave it blank if none of my lanes fits or `career-strategy.md` lists no lanes.
 - Leave Application date blank until I confirm I have submitted.
 - Status is one of: Considering, Preparing, Applied, Interviewing, Offer, Closed.
 - Outcome is one of: Accepted, Offer declined, Rejected, Withdrawn, No response. Leave it blank while the process is open.
