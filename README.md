@@ -12,6 +12,31 @@ A free toolkit that helps you decide which jobs are worth applying for, using th
 >
 > Feedback and suggestions are welcome through GitHub Issues.
 
+## Does it actually help?
+
+During my job search in Prague in 2024, I wish someone had given me a framework like this.
+
+In 2026, when I found myself looking for a job again, I built my own AI-assisted job search system. The goal was not to apply faster or automate everything with dozens of connectors and a complex technical setup. It was to make better and faster decisions about which opportunities deserved my time and effort.
+
+Here are the results of my two job searches, each lasting around three months:
+
+| | 2024 | 2026 |
+|---|---|---|
+| Applications | 222 | 29 |
+| Interviews | 18 | 6 |
+| Offers | 2 | 1 (accepted) |
+| Interviews per application | 8.1% | 20.7% |
+
+With my workflow, I sent 87% fewer applications and got 2.6x higher interview conversion.
+
+I didn't have any intention of building a public project. But in November 2026, I [shared my experience on Reddit](https://www.reddit.com/r/claude/comments/1y6dnnf/how_claude_helped_me_land_a_job_with_87_fewer/), and more than 100 people asked me to share my workflow or expressed interest in using it.
+
+So, here we are.
+
+I've adapted my personal workflow into an early, working version that you can use, customise and continue improving as your career evolves.
+
+I hope it helps you spend less time applying for the wrong jobs and more time pursuing the right ones.
+
 ## What it does
 
 1. **Helps you describe yourself.** A guided interview drafts your Master CV and Career Strategy from what you tell it. A STAR Story Bank is optional and recommended.
