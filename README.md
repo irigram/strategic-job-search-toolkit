@@ -20,7 +20,9 @@ In 2026, when I found myself looking for a job again, I built my own AI-assisted
 
 Here are the results of my two job searches, each lasting around three months:
 
-![Results of two job searches. 2024, chasing volume: 222 applications, 18 interviews, 8.1% interviews per application, 2 offers. 2026, strategic workflow: 29 applications, 6 interviews, 20.7% interviews per application, 1 offer (accepted).](assets/results-2024-vs-2026.png)
+<p align="center">
+  <img src="assets/results-2024-vs-2026.png" width="65%" alt="Results of two job searches. 2024, chasing volume: 222 applications, 18 interviews, 8.1% interviews per application, 2 offers. 2026, strategic workflow: 29 applications, 6 interviews, 20.7% interviews per application, 1 offer (accepted).">
+</p>
 
 With my workflow, I sent 87% fewer applications and got 2.6x higher interview conversion.
 
@@ -34,8 +36,8 @@ I hope it helps you spend less time applying for the wrong jobs and more time pu
 
 ## What it does
 
-1. **Helps you describe yourself.** A guided interview drafts your Master CV and Career Strategy from what you tell it. A STAR Story Bank is optional and recommended.
-2. **Judges one posting at a time** against your own criteria and hard limits, then stops.
+1. **Helps you describe yourself.** Two core context files, your Master CV and Career Strategy, are structured to help you think through and describe your goals and capabilities precisely. A STAR Story Bank is optional but highly recommended to fill in. You can fill the files in yourself or use the guided interview.
+2. **Judges one job posting at a time** against your own criteria and hard limits, then stops.
 3. **Prepares text only after you say go:** an editable CV draft and, if you ask, a short cover letter and notes to help you prepare for an interview.
 4. **Helps you keep track** with ready-to-paste rows for a spreadsheet you fill in yourself.
 
@@ -43,7 +45,7 @@ I hope it helps you spend less time applying for the wrong jobs and more time pu
 
 - It does not apply for jobs or send anything.
 - It does not promise interviews or offers.
-- It does not create Word or PDF files in this version.
+- It does not automatically create Word or PDF CV or cover letter files in this version.
 - It does not save or edit the files in your Project.
 
 ## What you need
@@ -71,11 +73,11 @@ Follow [START-HERE.md](START-HERE.md).
 
 ## Status and limitations
 
-**What has been tested.** The evaluation of a posting (Apply, Maybe or Skip), CV drafts, cover letters, interview preparation notes and the tracker rows were tested in a small number of runs with two invented people, on the version in this repository.
+**What has been tested.** The evaluation of a posting (Apply, Maybe or Skip), CV drafts, cover letters, interview preparation notes and the tracker rows were tested in a limited number of runs with two invented people, on the version in this repository.
 
 **What has not been tested enough.**
 
-- The guided interview is **beta, lightly tested**. In an earlier test it asked too many questions at once and, in one case, treated a disputed fact as settled. Review every draft it gives you and approve only what is true.
+- The guided interview is beta, tested on a limited number of scenarios. In an earlier test it asked too many questions at once and, in one case, treated a disputed fact as settled. Review every draft it gives you and approve only what is true. For a faster start with more complete context, you can use the [self-guided setup](START-HERE.md#5c-self-guided-setup-build-your-own-context).
 - Not tested: interview preparation without a story bank, a missing CV or strategy file, changing a verdict after you have said go, rejections after an interview, free-account limits, and company research for real employers.
 
 **Other limitations.**
