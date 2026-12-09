@@ -10,7 +10,7 @@ This file is a prompt you copy into a Claude chat. It interviews you and drafts 
 2. Attach the three template files from the `context` folder: `master-cv.md`, `career-strategy.md`, `star-story-bank.md`. If you already filled some in, attach your filled versions instead.
 3. Attach your current CV, or have it ready to paste.
 4. Copy everything in the box below and send it.
-5. When Claude gives you a finished file, download the file it offers, or copy the text into your own copy of that file and save it. The toolkit does not change the files in your Project: you update them yourself (see START-HERE, step 6).
+5. When Claude gives you a finished file, download the file it offers, or copy the text into your own copy of that file and save it. The toolkit does not change the files in your Project: you update them yourself (see START-HERE, step 5B).
 
 ## Prompt
 
