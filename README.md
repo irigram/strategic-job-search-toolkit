@@ -1,16 +1,18 @@
 # Strategic Job Search Toolkit
 
-by [IRIGRAM](https://irigram.com)
-
 **Apply less. Apply smarter.**
 
 A free toolkit that helps you decide which jobs are worth applying for, using the ordinary Claude app. It starts with your experience and your strategy, gives you an Apply, Maybe or Skip recommendation for each posting, and leaves the decision to you. No terminal or code is needed. It is intentionally simple in its technical setup but rich in meaningful professional context.
 
-> **First community release.** This toolkit is an adaptation of the personalised job search workflow developed and used during the author's own job search in 2026. Following interest from the Reddit community, it is shared free for others to explore, adapt and use.
+<p align="center"><sub>Developed with Claude Code; you do not need it to use the toolkit. Released under the <a href="LICENSE">MIT License</a>.</sub></p>
+
+<h3 align="center"><a href="#does-it-actually-help">Does it help?</a> | <a href="START-HERE.md">How to start</a> | <a href="#what-it-does">What it does</a> | <a href="#what-you-need">What you need</a></h3>
+
+> <sub>**First community release.** This toolkit is an adaptation of the personalised job search workflow developed and used during the author's own job search in 2026. Following interest from the Reddit community, it is shared free for others to explore, adapt and use.</sub>
 >
-> It is an early, working version, not a finished product. It has been tested with fictional candidate profiles, and not every scenario has been covered (see [Status and limitations](#status-and-limitations)). Check everything it writes before you rely on it.
+> <sub>It is an early, working version, not a finished product. It has been tested with fictional candidate profiles, and not every scenario has been covered (see [Status and limitations](#status-and-limitations)). Check everything it writes before you rely on it.</sub>
 >
-> Feedback and suggestions are welcome through GitHub Issues.
+> <sub>Feedback and suggestions are welcome through GitHub Issues.</sub>
 
 ## Does it actually help?
 
