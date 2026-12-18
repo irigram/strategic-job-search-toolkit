@@ -28,7 +28,7 @@ Here are the results of my two job searches, each lasting around three months:
 
 With my workflow, I sent 87% fewer applications and got 2.6x higher interview conversion.
 
-I didn't have any intention of building a public project. But in November 2026, I [shared my experience on Reddit](https://www.reddit.com/r/claude/comments/1y6dnnf/how_claude_helped_me_land_a_job_with_87_fewer/), and more than 100 people asked me to share my workflow or expressed interest in using it.
+I didn't have any intention of building a public project. But in November 2026, I [shared my experience on Reddit "How Claude helped me land a job with 87% fewer applications"](https://www.reddit.com/r/claude/comments/1y6dnnf/how_claude_helped_me_land_a_job_with_87_fewer/), and more than 100 people asked me to share my workflow or expressed interest in using it.
 
 So, here we are.
 
