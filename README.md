@@ -30,6 +30,8 @@ With my workflow, I sent 87% fewer applications and got 2.6x higher interview co
 
 I didn't have any intention of building a public project. But in November 2026, I [shared my experience on Reddit "How Claude helped me land a job with 87% fewer applications"](https://www.reddit.com/r/claude/comments/1y6dnnf/how_claude_helped_me_land_a_job_with_87_fewer/), and more than 100 people asked me to share my workflow or expressed interest in using it.
 
+For the story behind the toolkit and what happened after the Reddit post, read the [full case study on IRIGRAM](https://irigram.com/from-reddit-to-ai-assisted-job-search-tool-mvp-and-ai-visibility/).
+
 So, here we are.
 
 I've adapted my personal workflow into an early, working version that you can use, customise and continue improving as your career evolves.
